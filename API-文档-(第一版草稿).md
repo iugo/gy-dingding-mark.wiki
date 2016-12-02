@@ -53,11 +53,12 @@ Name | Type | Description
 ---- | ---- | ------
 name | string | 项目名称
 desc | string | 项目描述
-
+grading | string | 评分标准
 ```
 {
   "name": "测试项目",
-  "desc": "项目描述内容"
+  "desc": "项目描述内容",
+  "grading": "评分标准"
 }
 ```
 
@@ -87,7 +88,8 @@ Response
   "result": [{
     "id": 1,
     "name": "项目名称",
-    "desc": "项目描述"
+    "desc": "项目描述",
+    "grading": "评分标准"
   }]
 }
 ```
