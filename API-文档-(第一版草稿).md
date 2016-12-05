@@ -1,10 +1,10 @@
-## v1
+## v2
 
 ### 项目相关
 mark-items
 
 #### 新建项目
-    POST /api/v1/mark-items
+    POST /api/v2/mark-items
 
 Auth
 
@@ -41,7 +41,7 @@ Response
 
 #### 修改项目
 
-    PUT /api/v1/mark-items/:id
+    PUT /api/v2/mark-items/:id
 
 Auth
 
@@ -67,7 +67,7 @@ Response
 > Status: 204 No Content
 
 #### 删除项目
-    DELETE /api/v1/mark-items/:id
+    DELETE /api/v2/mark-items/:id
 
 Auth
 
@@ -77,8 +77,19 @@ Response
 
 > Status: 204 No Content
 
+#### 查看单一项目
+    GET /api/v2/mark-items/:id
+
+Auth
+
+有查看单一项目的权限.
+
+Response
+
+> Status: 204 No Content
+
 #### 查询已有项目
-    GET /api/v1/mark-items
+    GET /api/v2/mark-items
 
 Response
 
@@ -100,7 +111,7 @@ Response
 
 #### 新建任务
 
-    POST /api/v1/marks
+    POST /api/v2/marks
 
 Input
 
@@ -151,7 +162,7 @@ Response
 
 #### 修改任务
 
-    PATCH /api/v1/marks/:id
+    PATCH /api/v2/marks/:id
 
 Input
 
@@ -179,7 +190,7 @@ Response
 
 #### 删除任务
 
-    DELETE /api/v1/marks/:id
+    DELETE /api/v2/marks/:id
 
 Response
 
@@ -187,7 +198,7 @@ Response
 
 #### 查看已有任务
 
-	GET /api/v1/marks
+	GET /api/v2/marks
 
 Response
 
@@ -225,7 +236,7 @@ Response
 
 #### 进行评分
 
-	POST /api/v1/results/:id
+	POST /api/v2/results/:id
 
 Auth
 
@@ -261,7 +272,7 @@ Response
 
 #### 查看所有结果
 
-	GET /api/v1/results
+	GET /api/v2/results
 
 Input
 
@@ -274,17 +285,8 @@ enddate | 结束日期
 
 Response
 
-
-
 #### 查看某一任务的结果
 
-	GET /api/v1/results/:markId
+	GET /api/v2/results/:markId
 
 Response
-
-
-
-app.use(_.get('/api/v1/mark-info/:markId', api.v1.markInfo)); // 不验证权限
-app.use(_.post('/api/v1/mark/:markId', api.v1.markIt))
-app.use(_.get('/api/v1/results/:markId/mine', api.v1.myMarkResults))
-app.use(_.get('/api/v1/results/:markId', api.v1.markResults))
