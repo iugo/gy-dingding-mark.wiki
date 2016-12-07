@@ -88,7 +88,7 @@ Response
 
 > Status: 204 No Content
 
-#### 查询已有项目
+#### 查询已有项目列表
     GET /api/v2/mark-items
 
 Response
@@ -196,7 +196,7 @@ Response
 
 > Status: 204 No Content
 
-#### 查看已有任务
+#### 查看已有任务列表
 
 	GET /api/v2/marks
 
@@ -209,23 +209,7 @@ Response
     {
       "id": "10",
       "title": "任务标题",
-      "players": [
-        {
-          "emplId": 456,
-          "name": "李四"
-        }
-      ],
-      "items": {
-        "1": {
-          "score": 10,
-          "markers": [
-            {
-              "emplId": 123,
-              "name": "张三"
-            }
-          ]
-        }
-      }
+      "createTime": '1481079185'
     }
   ]
 }
