@@ -196,9 +196,28 @@ Response
 
 > Status: 204 No Content
 
+#### 查看单一任务详情
+
+    GET /api/v2/mark/:id
+
+Response
+
+```
+{
+  "error": 0,
+  "result": {
+    "id": "10",
+    "title": "任务标题",
+    "players": [],
+    "items": {},
+    "createTime": '1481079185'
+  }
+}
+```
+
 #### 查看已有任务列表
 
-	GET /api/v2/marks
+    GET /api/v2/marks
 
 Response
 
