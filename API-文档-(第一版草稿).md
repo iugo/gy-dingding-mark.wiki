@@ -160,9 +160,9 @@ Response
 }
 ```
 
-#### 修改任务
+#### 修改任务信息
 
-    PATCH /api/v2/marks/:id
+    PUT /api/v2/marks/:id
 
 Input
 
@@ -180,7 +180,8 @@ items | object | 考核项目 itemID: {"score": 5 ...}
       "emplId": "456",
       "name": "李四"
     }
-  ]
+  ],
+  "items": {}
 }
 ```
 
