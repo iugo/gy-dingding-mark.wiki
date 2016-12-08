@@ -206,7 +206,6 @@ Response
 {
   "error": 0,
   "result": {
-    "id": "10",
     "title": "任务标题",
     "players": [],
     "items": {},
