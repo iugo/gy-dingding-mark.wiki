@@ -277,14 +277,14 @@ Input
 
 Name | Type | Description
 ---- | ---- | ------
-player | string | 被评分人 ID
+player | object | 被评分人
 items | object | 所有项目评分
 id | string | 项目 ID, 如以下示例中的 `"5"`
 score | number | 项目得分
 total | number | 项目总分
 ```
 {
-  "player": "897878678",
+  "player": {},
   "items": [
     {"id":"6","score":72,"total":90}
   ]
