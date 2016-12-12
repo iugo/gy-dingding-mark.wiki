@@ -237,6 +237,34 @@ Response
 ### 结果相关
 用于数据查询.
 
+#### 查看评分信息
+
+    GET /api/v2/marks/:id/user
+
+Response
+
+```
+{
+	"error": 0,
+	"result": {
+		"title": "标题",
+		"players": [{
+			"name": "张三",
+			"avatar": "",
+			"emplId": "333"
+		}],
+		"items": [{
+			"id": 6,
+			"name": "测试项目",
+			"desc": "项目描述",
+			"grading": "请如实进行评分",
+			"score": "90"
+		}],
+		"createTime": "1481395046"
+	}
+}
+```
+
 #### 进行评分
 
 	POST /api/v2/results/:id
@@ -249,23 +277,17 @@ Input
 
 Name | Type | Description
 ---- | ---- | ------
-player | object | 被评分人
-score | object | 所有项目评分
-:itemId | key | 项目 ID, 如以下示例中的 `"5"`
+player | string | 被评分人 ID
+items | object | 所有项目评分
+id | string | 项目 ID, 如以下示例中的 `"5"`
+score | number | 项目得分
 total | number | 项目总分
-points | number | 项目得分
 ```
 {
-  "player": {
-    "emplId": 456,
-    "name": "李四"
-  },
-  "score": {
-    "5": {
-      "total": 10,
-      "points": 9
-    }
-  }
+  "player": "897878678",
+  "items": [
+    {"id":"6","score":72,"total":90}
+  ]
 }
 ```
 
